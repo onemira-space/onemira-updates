@@ -1,16 +1,16 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "notes": "",
-  "pub_date": "2026-11-26T12:18:44+08:00",
+  "pub_date": "2026-11-30T08:56:51+08:00",
   "default_architecture": "x86_64",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWVEQ0RwSTh3dDRCWjFtQ2U1Ymt2b3hvNkZSSXlWdHhkTVRyNFRiVWhzcTg5aXRadFdNcTAvZmhCQkJaUHdIams4VTFOZ0xKNzZ3Qng4LzNWYUtCdzk4V1UvMTYxZ1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjY5NjU5CWZpbGU6TWlyYV8xLjAuMjhfeDY0LXNldHVwLmV4ZQovaWsrYmZ2aHJMOFBPQkgzQkpsTUJqYWFVZWRPUzBqUjNmVk5qS0Z0cExNdDhPVmkreko4dThtQWM2dkxFNkwyWDUyMGU0bTF4N1lHTEI2eGF6LzNDZz09Cg==",
-      "url": "https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.11.26.1/OneMira-Windows-1.0.28-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWVEQ0RwSTh3dDRmS3FFQmUzWk56cithV292WHU5OEZyTSswalZ6OHppdmRwb1pRbnZ4aUErbDNjZXgyc0JCbHA2ZzNpZEZ3UW5lQjBPUDBPSU1HcDZrbXkxVXVUa1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA1MjY4CWZpbGU6TWlyYV8xLjAuMjlfeDY0LXNldHVwLmV4ZQpmZEEwSm8wUDQxUnhEemk5YWxFVnJnalpyemhkQ21waitNdllzdVp3ZVczeEtHUDBrck5EZllWalQvTzlSUzFRTEFSY0g4dXdCaWc4OEhQUzlHV2pEUT09Cg==",
+      "url": "https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.11.30.1/OneMira-Windows-1.0.29-x64-setup.exe"
     },
     "windows-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWVEQ0RwSTh3dDFLb0F3QTIxWDBxZ2FZNU5QbFM5WFRvbm53bEtXT1A3RHo4YjFMUFc0NGJMY2NqLzlRbXp1VTVsUVpoU1dUb3BHMmNKUVR4Vnp0cVJEdjNrUVYwWXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjgwMjMwCWZpbGU6TWlyYV8xLjAuMjhfYXJtNjQtc2V0dXAuZXhlCjNYQkh6UXBNbUdBVkx5eEVxbUJKbjQybGpVejh0eGdFZDRCT0VBNHcvWW14dW4xRXJkQnFUOTEzWGtWWm82VElEVW4yeUh3YkNkVklQRzlyVEFvQ0JRPT0K",
-      "url": "https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.11.26.1/OneMira-Windows-1.0.28-arm64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVWVEQ0RwSTh3dDVndDFKbGx3a2dqd2RMbm9vR2tHeHFGTXVZR3piRHZsOW5CMHZ1bmQ0UTVLaForemNrRXA4c2kzSXl1bmpELzY3WmVSY0ExRlZqQTRLbVNqay9jMUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyMDgzCWZpbGU6TWlyYV8xLjAuMjlfYXJtNjQtc2V0dXAuZXhlCkFhdEtwN2hReEtHcUorbzRoWVRDRUZBbXpBbmJPT0Q2UGJub0d4NUwzWEN5dWRma1dvRzZCaGE1eHdXQzB3WUJSMWpyd2dqWXV1ZkRxcDYxaXJNdENBPT0K",
+      "url": "https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.11.30.1/OneMira-Windows-1.0.29-arm64-setup.exe"
     }
   }
 }
