@@ -3,13 +3,13 @@
     <channel>
         <title>OneMira</title>
         <item>
-            <title>1.0.59</title>
-            <pubDate>Tue, 01 Dec 2026 03:40:23 +0800</pubDate>
-            <sparkle:version>96</sparkle:version>
-            <sparkle:shortVersionString>1.0.59</sparkle:shortVersionString>
+            <title>1.0.60</title>
+            <pubDate>Tue, 01 Dec 2026 15:29:56 +0800</pubDate>
+            <sparkle:version>98</sparkle:version>
+            <sparkle:shortVersionString>1.0.60</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.11.30.4/OneMira-macOS-1.0.59-arm64.zip" length="136648403" type="application/octet-stream" sparkle:edSignature="sfhuBCrr+WZavyXP55VJItpqOjpnNvwrSPmMLpFKs4nbBYUZqoB59smpzZgXTl6Mvpdddyx5Htz3Jp82vqIMCA==" />
+            <enclosure url="https://github.com/onemira-space/onemira-updates/releases/download/bundle-v2026.12.01.2/OneMira-macOS-1.0.60-arm64.zip" length="136650031" type="application/octet-stream" sparkle:edSignature="gzRYceylXC7XQ9zrSa1bQMZH5Yym0MwtmTwbVas7Q1iTeKfaGwGTbgjOsxYa4/CY/jTw1y0jgTAEIpvemK0XCA==" />
         </item>
     </channel>
 </rss>
