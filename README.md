@@ -1,6 +1,11 @@
 # onemira-updates
 
-Public update feeds for the OneMira desktop app.
+Public update feeds for OneMira desktop apps and C1 firmware.
+
+See the [release checklist](AGENTS.md) and [C1 firmware notes guide](firmware/bh1098/README.md).
+
+- [C1 firmware](firmware/bh1098/stable.json) — signed update metadata and user-facing release notes.
+- [Intel macOS](mira-context/macos/intel/appcast.xml) — Sparkle update manifest for Intel Macs.
 
 - `mira-context/macos/appcast.xml` — Sparkle update manifest, served via GitHub Pages at `https://updates.onemira.com/mira-context/macos/appcast.xml`.
 - `mira-context/windows/stable.json` — Tauri v2 Windows stable-channel manifest, served via GitHub Pages at `https://updates.onemira.com/mira-context/windows/stable.json`.
