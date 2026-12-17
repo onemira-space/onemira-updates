@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "channel": "direct",
+  "applicationId": "com.onemira.app.direct",
+  "versionCode": 6,
+  "versionName": "1.0.3",
+  "bytes": 220813504,
+  "sha256": "7809b46ef6484a49120fa0cf717f4363fa3e3b8440359ab2ca030b2879c31ab9",
+  "notes": {
+    "en": "With Nemotron 3.5 live transcription, pick a language or switch back to automatic detection while recording.\nRecording details now show when speaker identification is running after transcription.\nChange the app language in Settings without changing the transcription language.",
+    "zh-Hans": "使用 Nemotron 3.5 实时转录时，可在录音页选择识别语言或切回自动检测。\n转录结束后，录音详情会单独显示说话人识别状态。\n在设置中切换界面语言，不会改变转录语言。",
+    "de": "Bei der Live-Transkription mit Nemotron 3.5 kannst du während der Aufnahme eine Sprache auswählen oder zur automatischen Erkennung zurückkehren.\nIn den Aufnahmedetails siehst du nach der Transkription, wann die Sprechererkennung läuft.\nÄndern Sie die App-Sprache in den Einstellungen, ohne die Transkriptionssprache zu ändern.",
+    "ja": "Nemotron 3.5 のリアルタイム文字起こしでは、録音中に言語を選択したり、自動検出に戻したりできます。\n文字起こし後に話者識別を実行している間、録音の詳細にその状態が表示されます。\n設定でアプリの表示言語を変更しても、文字起こしの言語は変わりません。",
+    "fr": "Avec la transcription en direct de Nemotron 3.5, choisissez une langue ou revenez à la détection automatique pendant l’enregistrement.\nLes détails de l’enregistrement indiquent quand l’identification des locuteurs est en cours après la transcription.\nModifiez la langue de l’application dans les réglages sans changer celle de la transcription.",
+    "ko": "Nemotron 3.5 실시간 전사에서 녹음 중 언어를 선택하거나 자동 감지로 돌아갈 수 있습니다.\n전사 후 화자 식별이 진행 중이면 녹음 세부 정보에 표시됩니다.\n설정에서 앱 언어를 바꿔도 전사 언어는 그대로 유지됩니다.",
+    "es": "Con la transcripción en directo de Nemotron 3.5, elige un idioma o vuelve a la detección automática mientras grabas.\nLos detalles de la grabación indican cuándo se están identificando los hablantes después de la transcripción.\nCambia el idioma de la aplicación en Ajustes sin cambiar el de la transcripción.",
+    "it": "Con la trascrizione in tempo reale di Nemotron 3.5, puoi scegliere una lingua o tornare al rilevamento automatico mentre registri.\nI dettagli della registrazione mostrano quando è in corso l’identificazione degli interlocutori dopo la trascrizione.\nCambia la lingua dell’app nelle impostazioni senza modificare la lingua di trascrizione.",
+    "nl": "Kies bij live transcriptie met Nemotron 3.5 tijdens de opname een taal of schakel terug naar automatische detectie.\nIn de opnamegegevens zie je wanneer de sprekerherkenning na de transcriptie wordt uitgevoerd.\nWijzig de taal van de app in Instellingen zonder de transcriptietaal te wijzigen.",
+    "pt-PT": "Com a transcrição em direto do Nemotron 3.5, escolha um idioma ou volte à deteção automática durante a gravação.\nOs detalhes da gravação indicam quando a identificação dos oradores está em curso após a transcrição.\nAltere o idioma da aplicação nas definições sem alterar o idioma da transcrição."
+  }
+}
