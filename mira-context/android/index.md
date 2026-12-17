@@ -1,6 +1,6 @@
 # OneMira for Android · 安卓官网版
 
-[Download OneMira 1.0.4 (7) · 下载 APK](https://github.com/onemira-space/onemira-updates/releases/download/android-1.0.4-7/OneMira-1.0.4-7.apk)
+[Download OneMira 1.0.5 (8) · 下载 APK](https://github.com/onemira-space/onemira-updates/releases/download/android-1.0.5-8/OneMira-1.0.5-8.apk)
 
 Android 8.0+ · 211 MiB · `com.onemira.app.direct`
 
@@ -12,6 +12,6 @@ To check for updates, open Settings → Check for updates. Android will ask befo
 
 打开「设置 → 检查更新」即可查找新版本。安装前由 Android 请求确认。
 
-[Release notes · 更新说明](https://github.com/onemira-space/onemira-updates/releases/tag/android-1.0.4-7) · [Update feed · 版本清单](https://updates.onemira.com/mira-context/android/stable.json)
+[Release notes · 更新说明](https://github.com/onemira-space/onemira-updates/releases/tag/android-1.0.5-8) · [Update feed · 版本清单](https://updates.onemira.com/mira-context/android/stable.json)
 
-SHA-256: `499891a236f5f28e5cc78d861905aba0df51c385d936ebdb2d3a128dd1a94697`
+SHA-256: `b9402697937dfe203a4b69c63fee5f21848cf08a9f942ada174808cba8c2a635`
