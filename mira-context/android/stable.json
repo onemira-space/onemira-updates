@@ -2,20 +2,20 @@
   "schema": 1,
   "channel": "direct",
   "applicationId": "com.onemira.app.direct",
-  "versionCode": 9,
-  "versionName": "1.0.6",
+  "versionCode": 10,
+  "versionName": "1.0.7",
   "bytes": 220834988,
-  "sha256": "7ebfc3a2f1292d6f39f4964a65bf9384f068808ef0ec021b36e40e4f541491da",
+  "sha256": "aa7a36336691f117e02847c7d7ec82433d37acfb41b4969216fa406328bcce6e",
   "notes": {
-    "en": "A green dot on Settings lets you know when an update is available.\nStart an update in Settings and follow its progress while you keep using OneMira.",
-    "zh-Hans": "有新版本时，设置图标会显示一个小绿点。\n在设置页启动更新并查看进度，下载时可以继续使用 OneMira。",
-    "de": "Ein grüner Punkt am Einstellungssymbol zeigt ein verfügbares Update an.\nStarte das Update in den Einstellungen und verfolge den Fortschritt, während du OneMira weiter verwendest.",
-    "ja": "更新があると設定アイコンに緑の点が表示されます。\n設定から更新を開始し、OneMira を使いながら進行状況を確認できます。",
-    "fr": "Un point vert sur l’icône des réglages indique qu’une mise à jour est disponible.\nLancez la mise à jour dans les réglages et suivez sa progression tout en continuant à utiliser OneMira.",
-    "ko": "업데이트가 있으면 설정 아이콘에 녹색 점이 표시됩니다.\n설정에서 업데이트를 시작하고 OneMira를 계속 사용하면서 진행 상태를 확인하세요.",
-    "es": "Un punto verde en el icono de ajustes indica que hay una actualización disponible.\nInicia la actualización en los ajustes y sigue su progreso mientras usas OneMira.",
-    "it": "Un punto verde sull’icona delle impostazioni indica un aggiornamento disponibile.\nAvvia l’aggiornamento nelle impostazioni e segui i progressi mentre continui a usare OneMira.",
-    "nl": "Een groene stip op het instellingenpictogram geeft aan dat er een update beschikbaar is.\nStart de update in de instellingen en volg de voortgang terwijl je OneMira blijft gebruiken.",
-    "pt-PT": "Um ponto verde no ícone das definições indica que existe uma atualização disponível.\nInicie a atualização nas definições e acompanhe o progresso enquanto continua a utilizar o OneMira."
+    "en": "Open Settings and tap Check for updates under General. The current version and check results appear in the same row.",
+    "zh-Hans": "在设置的「通用」分组中点按「检查更新」，即可在同一行查看当前版本和检查结果。",
+    "de": "Tippe in den Einstellungen unter „Allgemein“ auf „Nach Updates suchen“. Die aktuelle Version und das Ergebnis stehen in derselben Zeile.",
+    "ja": "設定の「一般」で「アップデートを確認」をタップすると、現在のバージョンと確認結果が同じ行に表示されます。",
+    "fr": "Dans les réglages, touchez Rechercher les mises à jour sous Général. La version actuelle et le résultat figurent sur la même ligne.",
+    "ko": "설정의 일반에서 업데이트 확인을 누르세요. 같은 행에 현재 버전과 확인 결과가 표시됩니다.",
+    "es": "En los ajustes, pulsa Buscar actualizaciones en General. La versión actual y el resultado se muestran en la misma fila.",
+    "it": "Nelle impostazioni, tocca Cerca aggiornamenti in Generali. La versione attuale e il risultato appaiono sulla stessa riga.",
+    "nl": "Tik in de instellingen onder Algemeen op Zoek naar updates. De huidige versie en het resultaat staan op dezelfde regel.",
+    "pt-PT": "Nas definições, toque em Procurar atualizações em Geral. A versão atual e o resultado aparecem na mesma linha."
   }
 }
