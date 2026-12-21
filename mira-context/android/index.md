@@ -1,17 +1,17 @@
-# OneMira for Android · 安卓官网版
+# OneMira for Android · 安卓下载
 
-[Download OneMira 1.0.7 (10) · 下载 APK](https://github.com/onemira-space/onemira-updates/releases/download/android-1.0.7-10/OneMira-1.0.7-10.apk)
+[Google Play](https://play.google.com/store/apps/details?id=com.onemira.app) · [Release notes · 发布说明](https://github.com/onemira-space/onemira-updates/releases/tag/android-play-1.0.7-10)
 
-Android 8.0+ · 211 MiB · `com.onemira.app.direct`
+Android 8.0+ · 211 MiB · `com.onemira.app`
 
-This edition stores recordings and settings separately from the [Google Play edition](https://play.google.com/store/apps/details?id=com.onemira.app). If you installed OneMira from Google Play, keep updating through Play. Do not uninstall your app to switch channels.
+[下载 Google Play 签名的通用 APK · Download universal APK](https://github.com/onemira-space/onemira-updates/releases/download/android-play-1.0.7-10/OneMira-GooglePlay-1.0.7-10.apk)
 
-官网版与 [Google Play 版](https://play.google.com/store/apps/details?id=com.onemira.app) 分开保存数据。已使用 Play 版的用户，请继续在 Play 商店更新。请勿为切换渠道卸载原应用。
+这是 Google Play 正式版 1.0.7（10），与商店版使用相同的包名和签名。打开「设置 → 通用 → 检查更新」可通过 Google Play 检查更新。没有 Google Play 时，请从[安卓下载页](https://updates.onemira.com/mira-context/android/)手动获取后续版本。
 
-To check for updates, open Settings → Check for updates. Android will ask before installation.
+**原官网版用户请保留原应用。** 旧版（`com.onemira.app.direct`）和本版（`com.onemira.app`）会同时存在，录音、笔记和设置不会自动迁移。卸载旧版可能丢失本地数据。
 
-打开「设置 → 检查更新」即可查找新版本。安装前由 Android 请求确认。
+This universal APK is signed by Google Play for OneMira 1.0.7 (10). Go to Settings → General → Check for updates to check via Google Play. Without Google Play, download future versions manually from the [Android download page](https://updates.onemira.com/mira-context/android/).
 
-[Release notes · 更新说明](https://github.com/onemira-space/onemira-updates/releases/tag/android-1.0.7-10) · [Update feed · 版本清单](https://updates.onemira.com/mira-context/android/stable.json)
+**Keep the previous website edition installed.** It stores recordings, notes and settings separately. Installing this edition will not transfer your data. Uninstalling the old app may erase it.
 
-SHA-256: `aa7a36336691f117e02847c7d7ec82433d37acfb41b4969216fa406328bcce6e`
+SHA-256 `c10d475e004500689769c8135d2ddf595f0e7b3b523a359926b1c3791d1299c1`
